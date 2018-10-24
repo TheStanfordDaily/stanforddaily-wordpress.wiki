@@ -1,1 +1,1 @@
-Welcome to the stanforddaily-website wiki!
+Welcome to the [Stanford Daily](https://www.stanforddaily.com) website wiki!
