@@ -54,17 +54,19 @@ Before you begin to contribute to the Stanford Daily website, you have to set up
 
 ![](https://user-images.githubusercontent.com/4939421/47407268-30eb2c00-d70f-11e8-9853-162bd9ccf416.png)
 
+## Visiting your local website from other devices
+
+Sometimes you might want to see how the Daily website looks on your phones or tablets. To access your local website from other devices, click the "Enable" button next to "Live Link" at the bottom.
+
+Now a link will be shown. You can now visit your local website from other devices using this link. Remember to disable "Live Link" after you have finished testing.
+
 ## Final tips
 
 * For most, if not all, of the time, you only need to modify files inside the folder `wp-content/themes/jnews-child/`. You do not need to (and should not) modify any file inside the folder `wp-content/themes/jnews/`.
 
 * Before committing your changes, check carefully you are only committing the files you want to change.
 
-* Have fun!
-
-## Viewing your local website from other devices
-
-TODO...
+* Have fun! 😉
 
 ## Making changes and uploading the changes
 
