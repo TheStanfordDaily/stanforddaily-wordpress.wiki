@@ -10,7 +10,7 @@ Before you begin to contribute to the Stanford Daily website, you have to set up
 
 3. Launch the application. Initialize the app according to the instructions (just click Next should be okay).
 
-4. Click the button to “Create a new site.” You should be now on a page like this:
+4. Click the button “Create a new site.” You should be now on a page like this:
 
 ![](https://user-images.githubusercontent.com/4939421/47406886-698a0600-d70d-11e8-9c77-a028b19596bf.png)
 
@@ -44,15 +44,27 @@ Before you begin to contribute to the Stanford Daily website, you have to set up
 
 ![](https://user-images.githubusercontent.com/4939421/47407234-05684180-d70f-11e8-8763-a55650353f16.png)
 
-4. Then go to "Plugins", select all plugins, change "Bulk Actions" to "Activate", and click "Apply" button.
+4. Then go to "Plugins," select all plugins, change "Bulk Actions" to "Activate", and click "Apply" button.
 
 ![](https://user-images.githubusercontent.com/4939421/47407251-1b760200-d70f-11e8-9be9-7b7babd138d8.png)
 
 5. You will notice that there are lots of messages showing right now. You can safely ignore all of them.
 
-6. Now go to your local Daily site, and - congratulations! - you should be able to see a somewhat similar website to the actual Daily website.
+6. Now go to your local Daily site, and you should be able to see a somewhat similar website to the actual Daily website. Congratulations! You can now start working on your code and making the Stanford Daily website better than ever!
 
 ![](https://user-images.githubusercontent.com/4939421/47407268-30eb2c00-d70f-11e8-9853-162bd9ccf416.png)
+
+## Final tips
+
+* For most, if not all, of the time, you only need to modify files inside the folder `wp-content/themes/jnews-child/`. You do not need to (and should not) modify any file inside the folder `wp-content/themes/jnews/`.
+
+* Before committing your changes, check carefully you are only committing the files you want to change.
+
+* Have fun!
+
+## Viewing your local website from other devices
+
+TODO...
 
 ## Making changes and uploading the changes
 
