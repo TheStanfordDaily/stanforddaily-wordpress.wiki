@@ -40,7 +40,7 @@ Before you begin to contribute to the Stanford Daily website, you have to set up
 
 2. Open the cloned folder, copy the two folders `wp-content/themes` and `wp-content/plugins` from the cloned website to your local website folder (the one you opened in step 1).
 
-3. Login to your local Daily site. Go to "Appearance" - "Themes" and activate the theme "JNews - Child Theme."
+3. Login to your local Daily site. Go to "Appearance" - "Themes" and activate the theme "**JNews - Child Theme**" (NOT the "~~JNews~~" theme).
 
 ![](https://user-images.githubusercontent.com/4939421/47407234-05684180-d70f-11e8-8763-a55650353f16.png)
 
@@ -58,7 +58,17 @@ Before you begin to contribute to the Stanford Daily website, you have to set up
 
 Sometimes you might want to see how the Daily website looks on your phones or tablets. To access your local website from other devices, click the "Enable" button next to "Live Link" at the bottom.
 
-Now a link will be shown. You can now visit your local website from other devices using this link. Remember to disable "Live Link" after you have finished testing.
+Now a link (like `abcdefgh.ngrok.io`) will be shown. You can now visit your local website from other devices using this link. Remember to disable "Live Link" after you have finished testing.
+
+## Adding actual articles and other data to make the development site more realistic
+
+Currently, the local site only has one test article. To mock the actual site and test your design with different content, you have several options:
+
+* Using WordPress plugins like [FakerPress](https://wordpress.org/plugins/fakerpress/) to generate dummy content.
+
+* Exporting articles and other content from the actual Daily site and importing them into your local site using WordPress's built-in "Import" and "Export" tools (under the "Tools" section in admin page).
+
+* [ADVANCE] Importing the actual Daily database into your local database.
 
 ## Final tips
 
@@ -69,9 +79,5 @@ Now a link will be shown. You can now visit your local website from other device
 * Have fun! 😉
 
 ## Making changes and uploading the changes
-
-TODO...
-
-## Adding actual articles and other data to make the development site more realistic
 
 TODO...
