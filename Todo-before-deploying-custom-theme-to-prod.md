@@ -6,3 +6,5 @@ Set menu locations:
 Install WP-Subtitle https://wordpress.org/plugins/wp-subtitle/
 
 Deactivate all the JNews plugins
+
+Set the Daily's logo in "customizing -> site identity". ![image](https://user-images.githubusercontent.com/1689183/51092293-6e79b700-174a-11e9-9f82-835ac299ff51.png)
