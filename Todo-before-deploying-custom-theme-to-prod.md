@@ -5,7 +5,7 @@ Enable theme "Stanford Daily".
 
 2. Install WP-Subtitle https://wordpress.org/plugins/wp-subtitle/
 
-3. Deactivate all the JNews plugins (todo: or will we delete them @hesyifei)
+3. Deactivate all the JNews plugins (todo: or will we delete them ourselves?)
 
 4. Set the Daily's logo in "customizing -> site identity". ![image](https://user-images.githubusercontent.com/1689183/51092293-6e79b700-174a-11e9-9f82-835ac299ff51.png)
 
