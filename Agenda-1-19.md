@@ -1,3 +1,5 @@
+Sat Jan 19 2018, 3 PM - 4 PM PST
+
 - Intros
 - Slack
 - Github access
@@ -22,3 +24,5 @@
 - Stanford Open Data Project (see http://hodp.org/)
 - Send Mass Survey
 - Software: Tableau, Flourish, D3.js
+
+We will send a form: Web, Mobile, UI, Data Viz (link to story proposal)
