@@ -4,3 +4,17 @@
    - Create a [GitHub](https://github.com/) account if you don't have one already!
    - Let us know your GitHub username so that you are in the Daily team!
 - Projects
+
+## Tech team:
+- Website: jnews to custom theme upgrade (Yifei He) 
+- Website: events calendar
+- Website: jobs posting / advertising
+- Website: 
+- Mobile app: independent study
+- Mobile app: fix bugs, make more personalized
+- Website: data viz site
+
+## Data viz: 
+- Outward-facing content side of the Tech Team.
+- Data viz story proposals: 
+- example: why people are announcing earlier?
