@@ -19,3 +19,5 @@
 - Data viz story proposals (See slack / contact Dylan for the spreadsheet link and style guide) 
 - example: why people are announcing earlier?
 - Stanford Open Data Project (see http://hodp.org/)
+- Send Mass Survey
+- Software: Tableau, Flourish
