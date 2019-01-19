@@ -16,5 +16,6 @@
 
 ## Data viz: 
 - Outward-facing content side of the Tech Team.
-- Data viz story proposals (See slack / contact Dylan for the spreadsheet link) 
+- Data viz story proposals (See slack / contact Dylan for the spreadsheet link and style guide) 
 - example: why people are announcing earlier?
+- Stanford Open Data Project (see http://hodp.org/)
