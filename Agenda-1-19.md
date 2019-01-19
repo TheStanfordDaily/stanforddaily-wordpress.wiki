@@ -13,6 +13,7 @@
 - Mobile app: independent study
 - Mobile app: fix bugs, make more personalized
 - Website: data viz site
+- Stretch: chatbot for tips
 
 ## Data viz: 
 - Outward-facing content side of the Tech Team.
