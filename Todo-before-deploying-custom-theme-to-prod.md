@@ -12,3 +12,5 @@
 
 6. Go to "**Customizing**", change home page to "**static home page**":
 <img width=200 src=https://user-images.githubusercontent.com/1689183/51221077-be907f00-18ec-11e9-9ef2-d60c45a91971.png>
+
+7. Activate **Disqus Conditional Load** plugin and set relevant configuration in **Disqus** -> **Site Configuration**.
