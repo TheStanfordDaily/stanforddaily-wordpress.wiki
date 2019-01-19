@@ -1,3 +1,7 @@
+Now you can use [Vagrant](https://github.com/TheStanfordDaily/stanforddaily-website/blob/custom-theme/README.md) to set up the local server (which is way easier)!
+
+---
+
 Before you begin to contribute to the Stanford Daily website, you have to set up a **local development environment** so that you can test your code first before it is deployed on the actual Daily server. In another word, you will develop and debug using a cloned Stanford Daily website on your own computer. ([Why do we need a local development environment?](https://skillcrush.com/2017/09/25/whats-a-local-development-environment/))
 
 **[Local by Flywheel](https://local.getflywheel.com)** is a free local development environment for Mac and Windows designed to simplify the workflow of WordPress developers.
