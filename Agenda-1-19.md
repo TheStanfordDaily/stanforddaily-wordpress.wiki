@@ -1,4 +1,6 @@
 - Intros
 - Slack
 - Github access
+   - Create a [GitHub](https://github.com/) account if you don't have one already!
+   - Let us know your GitHub username so that you are in the Daily team!
 - Projects
