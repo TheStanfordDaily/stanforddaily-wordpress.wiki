@@ -9,7 +9,7 @@
 - Website: jnews to custom theme upgrade (Yifei He) 
 - Website: events calendar
 - Website: jobs posting / advertising
-- Website: Google AMP #61
+- Website: [Google AMP](https://github.com/TheStanfordDaily/stanforddaily-website/issues/61)
 - Mobile app: independent study
 - Mobile app: fix bugs, make more personalized
 - Website: data viz site
