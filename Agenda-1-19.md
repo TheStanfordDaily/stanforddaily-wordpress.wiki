@@ -21,4 +21,4 @@
 - example: why people are announcing earlier?
 - Stanford Open Data Project (see http://hodp.org/)
 - Send Mass Survey
-- Software: Tableau, Flourish
+- Software: Tableau, Flourish, D3.js
