@@ -23,6 +23,7 @@ Sat Jan 19 2018, 3 PM - 4 PM PST
 - example: why people are announcing earlier?
 - Stanford Open Data Project (see http://hodp.org/)
 - Send Mass Survey
+- Idea: get Carta data. Worse ranking professors, distribution of grades
 - Software: Tableau, Flourish, D3.js
 
 We will send a form: Web, Mobile, UI, Data Viz (link to story proposal)
