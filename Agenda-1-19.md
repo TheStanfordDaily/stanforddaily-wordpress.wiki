@@ -16,5 +16,5 @@
 
 ## Data viz: 
 - Outward-facing content side of the Tech Team.
-- Data viz story proposals: 
+- Data viz story proposals (See slack / contact Dylan for the spreadsheet link) 
 - example: why people are announcing earlier?
