@@ -5,3 +5,7 @@ Getting started? Check out how to [set up the Stanford Daily website using vagra
 Meeting agendas:
 
 * [[Jan 19, 2019|Agenda Jan 19, 2019]]
+
+Related:
+
+[[The Stanford Daily Custom REST API Documentation]]
