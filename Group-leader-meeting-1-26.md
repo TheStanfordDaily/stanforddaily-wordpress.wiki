@@ -1,3 +1,12 @@
+# Recap
+- Make a slack channel for your group
+- Meet regularly with your group
+- Use github pull requests and issues and project boards to track progress
+- Make sure people work on github branches and then submit pull requests.
+- We shared our visions for each of the groups.
+
+# Visions
+
 Arjun
 - Open data project - make university data transparent, reduce cost of analyzing it.
 - Some unstructured, some not released, released late
