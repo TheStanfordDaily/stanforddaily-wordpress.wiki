@@ -1,0 +1,29 @@
+Arjun
+Open data project - make university data transparent, reduce cost of analyzing it.
+Some unstructured, some not released, released late
+Our job is to turn unstructured to structured format; if data doesn’t exist, to hold them accountable.
+Two steps: Figure out where everything is, make a website
+Use standards for city open data portals. 
+APIs
+Meal plans, campus crime, diversity
+
+Vivian
+Mobile app team
+Submit tips
+Updates, or events, functionality?
+iPad
+Account system
+Composing?
+
+Yifei
+New website theme: team
+Part of the theme - UI design
+Other: doing other things
+
+Lily
+Modeling the draw team
+Given some characteristics, 
+
+Dylan (individual)
+Campus party statistics
+etc.
