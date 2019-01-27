@@ -1,4 +1,5 @@
 # Recap
+- Members: Ashwin, Arjun, Vivian, Yifei, Dylan, Lily, Millie
 - Make a slack channel for your group
 - Meet regularly with your group
 - Use github pull requests and issues and project boards to track progress
