@@ -21,7 +21,7 @@ Returns an author's information including author ID, name, email, cover image, f
 ## The Stanford Daily - Locations
 
 ### Get Locations List & Info
-Returns a list of locations (name, aliases, description, coordinates, tag slug, number of articles), and returns articles (three articles per `page`) related to a location.
+Returns a list of locations (ID, name, aliases, description, coordinates, tag slug, number of articles), and returns articles (three articles per `page`) related to a location.
 
 * **URL:** `/locations`
 * **Method:** `GET`
