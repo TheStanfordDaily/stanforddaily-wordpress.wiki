@@ -20,33 +20,40 @@ Returns an author's information including author ID, name, email, cover image, f
 
 ## The Stanford Daily - Locations
 
-### Get Locations List & Info
-Returns a list of locations (ID, name, aliases, description, coordinates, tag slug, number of articles), and returns articles (three articles per `page`) related to a location.
+### Get / search Locations List
+Returns a list of locations (ID, name, aliases, description, coordinates, tag slug, number of articles).
 
 * **URL:** `/locations`
 * **Method:** `GET`
 * **URL Params:**
-  * **Optional**: `id=[integer]` (a location's ID), `page=[integer]`
+  * `[none]`: Returns all places
+  * `?q={text}`: Returns a list of locations relevant to the searched words.
+  * `?lat={lat}&long={long}&radius={radius}`: Returns a list of locations within the input radius (in miles) of the input coordinates.
 * **Data Params:** None
 * **Example:**
   * http://stanforddaily2.staging.wpengine.com/wp-json/tsd/v1/locations
-  * http://stanforddaily2.staging.wpengine.com/wp-json/tsd/v1/locations?id=1
-  * http://stanforddaily2.staging.wpengine.com/wp-json/tsd/v1/locations?id=2&page=3
+  * http://stanforddaily2.staging.wpengine.com/wp-json/tsd/v1/locations?q=Memorial%20Church
+  * http://stanforddaily2.staging.wpengine.com/wp-json/tsd/v1/locations?lat=37.425608&long=-122.170691&radius=0.3
 
-### Search Locations
-Returns a list of locations relevant to the searched words.
+### Get Location Info & Posts
+Returns information related to a location.
 
-* **URL:** `/locations_search`
+These information include:
+- `type=[none]`: Information of this location.
+- `type=posts`: All posts related to this location. (`page=[integer]`)
+
+* **URL:** `/locations/:id/:type`
 * **Method:** `GET`
-* **URL Params:** `q=[string]` (may include anything including white spaces)
-* **Data Params:** None
-* **Example:** http://stanforddaily2.staging.wpengine.com/wp-json/tsd/v1/locations_search?q=Memorial%20Church
+* **URL Params:**
 
-### Search Coordinates
-Returns a list of locations within the input radius (in miles) of the input coordinates.
+  **Required:**
+   * `id=[integer]` (a location's ID)
 
-* **URL:** `/locations/coordinates/:lat,:long/:radius`
-* **Method:** `GET`
-* **URL Params:** `lat=[decimal]`, `lat=[decimal]`, `radius=[positive decimal]` (in miles)
+  **Optional:**
+   * `[none]`: Return information about this location.
+   * `type=posts`: Return all posts related to this location (with `page=[integer]`).
+
 * **Data Params:** None
-* **Example:** http://stanforddaily2.staging.wpengine.com/wp-json/tsd/v1/locations/coordinates/37.425608,-122.170691/0.3
+* **Example:** 
+  * http://stanforddaily2.staging.wpengine.com/wp-json/tsd/v1/locations/1
+  * http://stanforddaily2.staging.wpengine.com/wp-json/tsd/v1/locations/2/posts?page=2
