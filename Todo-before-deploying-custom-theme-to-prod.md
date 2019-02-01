@@ -14,3 +14,6 @@
 <img width=200 src=https://user-images.githubusercontent.com/1689183/51221077-be907f00-18ec-11e9-9ef2-d60c45a91971.png>
 
 7. Activate **Disqus for WordPress** plugin and set relevant configuration in **Disqus** -> **Site Configuration**.
+
+8. Check if site icon (favicon) is set in "**Customizing**" -> "**Site Identity**" -> "**Site Icon**".
+<img width="200" alt="screen shot 2019-01-31 at 11 37 15 pm" src="https://user-images.githubusercontent.com/4939421/52109130-3f1fd280-25b1-11e9-98e5-fa2bf5f2ae10.png">
