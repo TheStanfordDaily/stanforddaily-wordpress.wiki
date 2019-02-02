@@ -17,7 +17,7 @@ Arjun
 - Assign each person to be in charge of a couple of datasets each
 - Stanford Institutional Research and Decision Support - SU Statistics (https://irds.stanford.edu/institutional-research/analytical-reports/stanford-university-statistics)
 - Dylan should develop a template for sending an email to request data.
-- Ashwin: use S3
+- Ashwin: Use S3 to store data.
 
 Lily
 - meeting with team tomorrow
@@ -30,4 +30,12 @@ John
 
 Elena - News DE
 - News + data viz collab
-- Political financing?
+- Possible stories: Political financing?
+
+CARTA: Top 25, worst 25 classes
+
+Dylan
+- individual data stories in the Google sheet
+
+Ashwin
+- Present at ME meeting
