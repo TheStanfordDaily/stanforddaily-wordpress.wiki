@@ -2,6 +2,8 @@ Ashwin, Elena, Lily, Dylan, Arjun, Yifei, John
 
 Ashwin
 - Advertising
+- Donations box
+- Sidebar: tips box
 
 Yifei
 - Start with simple tasks
