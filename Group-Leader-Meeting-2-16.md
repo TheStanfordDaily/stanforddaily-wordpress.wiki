@@ -25,7 +25,7 @@ Vivian - mobile app
 - Ashwin/Yifei: fix to production url.
 
 Lily (not here):
-- Modeling the Draw mockups and feedback
+- Modeling the Draw mockups and feedback (see linked PPT)
 
 Ashwin
 - carta
