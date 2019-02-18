@@ -32,6 +32,9 @@ Ashwin
 - sponsorship packages
 - mobile app release
 
-Arjun - ODP - ?
+Arjun - ODP
+- Group members have been adding datasets to a spreadsheet and then choosing which ones to be responsible for
+- Starting to write scraping scripts
+- Meeting this coming Wednesday
 
 Farzaan - ?
