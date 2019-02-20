@@ -24,5 +24,5 @@ Add a new magazine issue to the slider on https://www.stanforddaily.com/category
         "issue" => "3",
         "date" => "02.19.19",
         "id" => "28430991/67880779",
-        "image" => 1146963),
+        "image" => 1149963),
 ```
