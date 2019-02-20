@@ -1,3 +1,9 @@
+# Objective
+Add a new magazine issue to the slider on https://www.stanforddaily.com/category/magazine/
+![image](https://user-images.githubusercontent.com/1689183/53065246-b8f3ff00-347f-11e9-91c3-91dc4d8b5df7.png)
+
+
+# Steps
 1. go to https://issuu.com/home/published and sign in with eic@stanforddaily.com account
 ![image](https://user-images.githubusercontent.com/1689183/53065043-e7bda580-347e-11e9-9eab-9729efd7e379.png)
 2. click add to website -> add to website
