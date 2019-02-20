@@ -37,4 +37,9 @@ Arjun - ODP
 - Starting to write scraping scripts
 - Meeting this coming Wednesday
 
-Farzaan - ?
+Farzaan 
+- Met Grace who has experience with SEO and WP specifically
+   - She is looking at APIs we can use to add better SEO to our website
+- Set up custom AMP theme template on all of our computers
+   - Beginning to familiarize with PHP
+- Set up google analytics for Grace
