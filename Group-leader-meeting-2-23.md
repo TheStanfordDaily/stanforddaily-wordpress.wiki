@@ -1,4 +1,4 @@
-2/23/18 3 PM - Yifei, Ashwin, Farzaan
+2/23/18 3 PM - Yifei, Ashwin, Lily, Farzaan
 
 Yifei -- 
 Hee Jung
@@ -13,7 +13,7 @@ Google Analytics tutorials
 Adsense? - 10k
 
 Lily -- Modeling the Draw
-- 
+- making slow progress
 
 Ashwin -- 
 - maps
