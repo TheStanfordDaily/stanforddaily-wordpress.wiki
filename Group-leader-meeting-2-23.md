@@ -19,13 +19,14 @@ Ashwin --
 - maps
 - archive site
 
-John -- 
-Dylan -- 
-Vivian --
-Ashwin -- 
 Arjun -- Open Data 
 - using tabula to convert pdf's (going pretty well so far)
 - started Coding it Forward fellowship/mentorship program
 - doing product evaluation
 - will begin web design on Wednesday
+
+John -- 
+Dylan -- 
+Vivian --
+Ashwin -- 
 Farzaan -- 
