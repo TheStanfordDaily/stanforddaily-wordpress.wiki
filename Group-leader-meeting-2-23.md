@@ -27,6 +27,4 @@ Arjun -- Open Data
 
 John -- 
 Dylan -- 
-Vivian --
-Ashwin -- 
-Farzaan -- 
+Vivian -- 
