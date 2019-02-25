@@ -23,5 +23,9 @@ John --
 Dylan -- 
 Vivian --
 Ashwin -- 
-Arjun -- 
+Arjun -- Open Data 
+- using tabula to convert pdf's (going pretty well so far)
+- started Coding it Forward fellowship/mentorship program
+- doing product evaluation
+- will begin web design on Wednesday
 Farzaan -- 
