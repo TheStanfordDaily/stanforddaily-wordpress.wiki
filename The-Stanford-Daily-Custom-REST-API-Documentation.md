@@ -57,3 +57,14 @@ These information include:
 * **Example:** 
   * http://stanforddaily2.staging.wpengine.com/wp-json/tsd/v1/locations/1
   * http://stanforddaily2.staging.wpengine.com/wp-json/tsd/v1/locations/2/posts?page=2
+
+## The Stanford Daily Push Notification Plugin
+
+### Set user info
+Set the information (subscription list) of the user (based on token).
+
+* **URL:** `/push-notification/users/:token`
+* **Method:** `PUT`
+* **URL Params:** `token=[string]`
+* **Data Params:** `subscribing=[array]`
+* **Example:** https://www.stanforddaily.com/wp-json/tsd/v1/push-notification/users/ExponentPushToken[xxxxxxxxxxxxxxxxxxxxxx]
