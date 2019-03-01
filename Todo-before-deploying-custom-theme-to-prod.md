@@ -1,3 +1,7 @@
+0. Go to FTP and rename "plugins" directory to "plugins-2"
+
+0. Git push to deploy new code
+
 0. Go to wp-admin and update the database.
 ![image](https://user-images.githubusercontent.com/1689183/53654063-a4db9a80-3c01-11e9-914c-31222338b7d9.png)
 
