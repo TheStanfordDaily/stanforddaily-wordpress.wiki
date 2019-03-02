@@ -13,6 +13,8 @@
 
 3. Activate **[WP Subtitle](https://wordpress.org/plugins/wp-subtitle/)** and **[Classic Editor](https://wordpress.org/plugins/classic-editor/)**.
 
+3.5. Go to widgets and remove sidebar from home page.
+
 4. Deactivate all the JNews plugins (todo: or will we delete them ourselves?)
 
 5. Set the Daily's logo in "**Customizing** -> **Site Identity** -> **Logo**".
