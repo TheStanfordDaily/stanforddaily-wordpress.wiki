@@ -66,5 +66,13 @@ Set the information (subscription list) of the user (based on token).
 * **URL:** `/push-notification/users/:token`
 * **Method:** `PUT`
 * **URL Params:** `token=[string]`
-* **Data Params:** (json) `{"subscribing":{"list":[...],"category_ids":[...],"author_ids":[...],"location_ids":[...]}}`
+* **Data Params:** (json) `
+{"subscribing":
+     {
+       "list":[...],
+       "category_ids":[...],
+       "author_ids":[...],
+       "location_ids":[...]
+     }
+}`
 * **Example:** https://www.stanforddaily.com/wp-json/tsd/v1/push-notification/users/ExponentPushToken[xxxxxxxxxxxxxxxxxxxxxx]
