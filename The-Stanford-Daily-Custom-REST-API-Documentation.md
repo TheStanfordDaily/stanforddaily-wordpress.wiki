@@ -66,7 +66,9 @@ Set the information (subscription list) of the user (based on token).
 * **URL:** `/push-notification/users/:token`
 * **Method:** `PUT`
 * **URL Params:** `token=[string]`
-* **Data Params:** (json) `
+* **Data Params:** (json)
+
+`
 {"subscribing":
      {
        "list":[...],
