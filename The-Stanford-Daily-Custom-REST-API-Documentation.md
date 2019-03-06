@@ -69,13 +69,13 @@ Set the information (subscription list) of the user (based on token).
 * **Data Params:** (json)
 
 ```
-{"subscribing":
-     {
-       "list":[...],
-       "category_ids":[...],
-       "author_ids":[...],
-       "location_ids":[...]
-     }
+{
+	"subscribing": {
+		"list": [...],
+		"category_ids": [...],
+		"author_ids": [...],
+		"location_ids": [...]
+	}
 }
 ```
 
