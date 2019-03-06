@@ -76,6 +76,7 @@ Set the information (subscription list) of the user (based on token).
        "author_ids":[...],
        "location_ids":[...]
      }
-}```
+}
+```
 
 * **Example:** https://www.stanforddaily.com/wp-json/tsd/v1/push-notification/users/ExponentPushToken[xxxxxxxxxxxxxxxxxxxxxx]
